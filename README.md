@@ -67,3 +67,5 @@ Context management: Solved with Streamlit session state.
 Relevant question generation: Solved with dynamic prompt construction.
 
 Privacy: No permanent storage; demo-only data handling.
+
+demo link: https://drive.google.com/file/d/1NqDik9K2aupkea_Eg0U9tpQdmykcDjSk/view?usp=sharing
